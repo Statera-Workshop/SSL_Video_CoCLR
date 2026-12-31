@@ -1,0 +1,17 @@
+{
+ "name": "sslb_coclr",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe below random-init error",
+ "metric": "clip-probe test MSE (speed, yaw rate; std units)",
+ "value": 0.6198,
+ "chance": 0.6285,
+ "first10_loss": 3.4593,
+ "last10_loss": 0.38039,
+ "gpu_h": 0.028,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 15:38",
+ "notes": "CoCLR (Han et al. 2020) reduced: RGB encoder and frame-difference encoder (Workshop substitute for TV-L1 flow); stage 1 (first half): InfoNCE per modality (tau 0.1, queue 2048); stage 2: the RGB encoder's positives are extended by the 5 nearest queue entries in the frame-difference space (multi-instance InfoNCE), and vice versa; probe on the RGB encoder; 4000 steps x 32 clips; probe 1333 / 640 clips; seed 777"
+}
